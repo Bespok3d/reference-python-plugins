@@ -5,3 +5,4 @@ __pycache__/
 # Python deps are baked in CI (ADR-0036), never committed; bake-deps.sh regenerates them.
 */files/wheels/
 */files/site-packages/
+node_modules/
