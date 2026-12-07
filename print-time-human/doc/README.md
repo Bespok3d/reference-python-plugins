@@ -34,8 +34,8 @@ to Klipper over its API.
 ## Build
 
 ```sh
-npm install github:Bespok3d/b3-builder
-npx b3-builder build --source ./print-time-human --atom-repo Bespok3d/reference-python-plugins --bake
+npm install -g @bespok3d/builder
+b3-builder build --source ./print-time-human --atom-repo Bespok3d/reference-python-plugins --bake
 # --bake installs klipper_requirements.txt into files/site-packages, then packs
 # -> dist/print-time-human-<version>.b3
 ```
